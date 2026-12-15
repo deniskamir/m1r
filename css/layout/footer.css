@@ -1,0 +1,11 @@
+.footer {
+    background-color: var(--color-card);
+    padding: 40px 20px;
+    text-align: center;
+    margin-top: 60px;
+    border-top: 1px solid var(--color-border);
+}
+
+.footer__copyright {
+    color: var(--color-muted);
+}

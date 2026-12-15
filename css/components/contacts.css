@@ -1,0 +1,112 @@
+.contacts {
+    max-width: var(--container-width);
+    margin: 60px auto;
+    padding: 0 20px;
+    display: flex;
+    gap: 50px;
+    align-items: center;
+}
+
+.contacts__info {
+    flex: 1;
+}
+
+.contacts__title {
+    font-size: 48px;
+    margin-bottom: 20px;
+    color: #0b1e32;
+}
+
+.contacts__list {
+    font-size: 18px;
+    line-height: 2;
+    color: #333;
+}
+
+.contact-form {
+    flex: 1;
+    background-color: var(--color-card);
+    padding: 30px;
+    border-radius: 20px;
+    box-shadow: 0 4px 15px rgba(0,0,0,0.3);
+}
+
+.contact-form__title {
+    font-size: 24px;
+    margin-bottom: 5px; 
+    text-align: center;
+    color: var(--color-text);
+}
+
+.contact-form__desc {
+    text-align: center;
+    color: var(--color-muted);
+    margin-bottom: 20px;
+    font-size: 15px;
+}
+
+.contact-form__group {
+    margin-bottom: 10px;
+}
+
+.contact-form__label {
+    display: block;
+    margin-bottom: 4px;
+    font-weight: 600;
+    color: var(--color-text);
+    font-size: 15px;
+}
+
+.contact-form__input,
+.contact-form__textarea {
+    width: 100%;
+    padding: 10px 12px;
+    border: 1px solid #ccc;
+    border-radius: 8px;
+    font-family: inherit;
+    box-sizing: border-box;
+    margin-bottom: 0;
+}
+
+.contact-form__textarea {
+    resize: vertical;
+    min-height: 90px;
+}
+
+.contact-form__btn {
+    background-color: var(--color-blue);
+    color: #07111f;
+    border: none;
+    padding: 14px 30px;
+    border-radius: 8px;
+    font-size: 16px;
+    font-weight: 700;
+    cursor: pointer;
+    width: 100%;
+    margin-top: 10px;
+    transition: background-color 0.3s;
+}
+
+.contact-form__btn:hover {
+    background-color: var(--color-blue-dark);
+    color: #ffffff;
+}
+
+.contact-form__error {
+    display: block;
+    color: #ff4d4d;
+    font-size: 13px;
+    margin-top: 2px;
+    min-height: 16px;
+}
+
+.contact-form__input_error,
+.contact-form__textarea_error {
+    border: 2px solid #ff4d4d !important;
+}
+
+@media (max-width: 768px) {
+    .contacts {
+        flex-direction: column;
+    }
+}

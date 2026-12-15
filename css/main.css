@@ -1,0 +1,17 @@
+@import url("./base/normalize.css");
+@import url("./base/variables.css");
+@import url("./base/fonts.css");
+@import url("./base/base.css");
+
+@import url("./layout/container.css");
+@import url("./layout/header.css");
+@import url("./layout/footer.css");
+
+@import url("./components/hero.css");
+@import url("./components/features.css");
+@import url("./components/products.css");
+@import url("./components/contacts.css");
+@import url("./components/catalog.css");
+@import url("./components/about.css");
+@import url("./components/buy.css");
+@import url("./components/product.css");

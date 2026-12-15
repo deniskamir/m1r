@@ -1,0 +1,113 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>WWater — Главная</title>
+    <link rel="stylesheet" href="css/main.css">
+</head>
+<body>
+    <header class="header">
+        <nav class="navigation" aria-label="Основная навигация">
+            <a class="navigation__logo" href="index.html">WWater</a>
+
+            <button class="navigation__burger" id="burgerBtn" aria-label="Открыть меню">
+                <span></span>
+                <span></span>
+                <span></span>
+            </button>
+
+    
+            <ul class="navigation__list" id="navList">
+                <li>
+                    <a class="navigationlink navigationlink_active" href="index.html">
+                        Главная
+                    </a>
+                </li>
+                <li>
+                    <a class="navigation__link" href="product-original.html">
+                        Каталог
+                    </a>
+                </li>
+                <li>
+                    <a class="navigation__link" href="about.html">
+                        О бренде
+                    </a>
+                </li>
+                <li>
+                    <a class="navigation__link" href="contacts.html">
+                        Контакты
+                    </a>
+                </li>
+            </ul>
+    
+            <a class="navigation__button" href="buy.html">Где купить?</a>
+        </nav>
+    </header>
+
+    <main class="main">
+                <section class="hero" aria-labelledby="hero-title">
+            <div class="hero__content">
+                <h1 class="hero__title" id="hero-title">
+                    Чистая вода<br>
+                    для твоих<br>
+                    больших целей
+                </h1>
+
+                <p class="hero__description">
+                    WWater — современный бренд питьевой воды,
+                    созданный для тех, кто ценит качество,
+                    чистоту и заботится о себе.
+                </p>
+
+                <a class="hero__button" href="catalog.html">Смотреть продукцию &rarr;</a>
+            </div>
+
+            <figure class="hero__figure">
+                <img class="hero__image" src="images/ww.png" alt="Бутылка питьевой воды WWater">
+            </figure>
+        </section>
+
+        <section class="products">
+            <h2 class="products__title">Наша продукция</h2>
+            <p class="products__subtitle">Выбери свой вкус. Найди идеальный формат для каждого дня.</p>
+                        <div class="products__grid">
+
+                <div class="product-card">
+                    <img class="product-card__image" src="images/bottle-original.png" alt="Бутылка WWater Original">
+                    <h3 class="product-card__title">WWATER Original</h3>
+                    <p class="product-card__desc">Классическая вода с идеальным балансом минералов.</p>
+                    <a class="product-card__btn" href="product-original.html">Подробнее</a>
+                </div>
+
+                <div class="product-card">
+                    <img class="product-card__image" src="images/bottle-sport.png" alt="Бутылка WWater Sport">
+                    <h3 class="product-card__title">WWATER Sport</h3>
+                    <p class="product-card__desc">Вода с электролитами для восстановления после тренировок.</p>
+                    <a class="product-card__btn" href="product-sport.html">Подробнее</a>
+                </div>
+
+                <div class="product-card">
+                    <img class="product-card__image" src="images/bottle-zero.png" alt="Бутылка WWater Zero">
+                    <h3 class="product-card__title">WWATER Zero</h3>
+                    <p class="product-card__desc">Лёгкая вода с нулевым содержанием натрия.</p>
+                    <a class="product-card__btn" href="product-zero.html">Подробнее</a>
+                </div>
+
+                <div class="product-card">
+                    <img class="product-card__image" src="images/bottle-fusion.png" alt="Бутылка WWater Fusion">
+                    <h3 class="product-card__title">WWATER Fusion</h3>
+                    <p class="product-card__desc">Вода с натуральными экстрактами манго и лайма.</p>
+                    <a class="product-card__btn" href="product-fusion.html">Подробнее</a>
+                </div>
+
+            </div>
+        </section>
+    </main>
+
+    <footer class="footer">
+        <p class="footer__copyright">© 2026 WWater. Все права защищены.</p>
+    </footer>
+<script src="js/menu.js"></script>
+</body>
+</html>

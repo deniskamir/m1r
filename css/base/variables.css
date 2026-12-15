@@ -1,0 +1,10 @@
+:root {
+    --color-bg: #07131f;
+    --color-card: #10283a;
+    --color-text: #ffffff;
+    --color-muted: #a5b8c9;
+    --color-blue: #69d7ff;
+    --color-blue-dark: #168fc2;
+    --font-main: 'Inter', sans-serif;
+    --container-width: 1180px;
+}

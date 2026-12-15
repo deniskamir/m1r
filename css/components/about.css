@@ -1,0 +1,219 @@
+.about-hero {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    background-image: url("../../images/bg-about.jpg");
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+    min-height: 100vh;
+    padding: 160px 5% 80px; 
+    gap: 5%;
+}
+
+.about-hero__content {
+    flex: 0 1 600px; 
+    z-index: 2;
+}
+
+.about-hero__title {
+    font-size: 72px; 
+    line-height: 1.05;
+    margin-bottom: 25px;
+    color: #0b1e32;
+}
+
+.about-hero__accent {
+    color: #28c7fa; 
+}
+
+.about-hero__text {
+    font-size: 20px; 
+    color: #333;
+    line-height: 1.6;
+    margin-bottom: 35px;
+}
+
+.about-hero__btn {
+    display: inline-block;
+    padding: 16px 36px;
+    background: rgba(255, 255, 255, 0.7); 
+    backdrop-filter: blur(5px);
+    border: 1px solid rgba(255, 255, 255, 0.9);
+    color: #0b1e32;
+    text-decoration: none;
+    border-radius: 30px;
+    font-weight: 600;
+    font-size: 18px;
+    transition: all 0.3s;
+}
+
+.about-hero__btn:hover {
+    background: #ffffff;
+    box-shadow: 0 4px 15px rgba(0,0,0,0.1);
+}
+
+.about-hero__image-wrap {
+    flex: 0 0 auto; 
+    z-index: 2;
+}
+
+.about-hero__image {
+    width: 100%;
+    max-width: 450px; 
+    filter: drop-shadow(0 30px 40px rgba(0,0,0,0.2)); 
+}
+
+.about-hero__features {
+    flex: 0 1 400px; 
+    display: flex;
+    flex-direction: column;
+    gap: 45px;
+    z-index: 2;
+}
+
+.about-hero__feature {
+    display: flex;
+    align-items: flex-start;
+    gap: 20px;
+}
+
+.about-hero__icon {
+    width: 55px; 
+    height: 55px;
+    object-fit: contain;
+}
+
+.about-hero__feature-text h3 {
+    font-size: 24px; 
+    color: #0b1e32;
+    margin-bottom: 10px;
+}
+
+.about-hero__feature-text p {
+    font-size: 17px; 
+    color: #444;
+    line-height: 1.5;
+}
+
+.about-company {
+    max-width: var(--container-width);
+    margin: 0 auto;
+    padding: 80px 20px;
+}
+
+.about-company__title {
+    font-size: 42px;
+    color: #0b1e32;
+    margin-bottom: 40px;
+    text-align: center;
+}
+
+.about-company__grid {
+    display: flex;
+    gap: 30px;
+    align-items: flex-start;
+}
+
+.about-company__col {
+    flex: 1;
+    display: flex;
+    flex-direction: column;
+    gap: 30px;
+}
+
+.about-company__card {
+    background-color: #ffffff; 
+    padding: 30px;
+    border-radius: 16px;
+    color: #555;
+    line-height: 1.6;
+    font-size: 16px;
+    box-shadow: 0 4px 15px rgba(0,0,0,0.05);
+}
+
+.about-company__card_image {
+    padding: 0;
+    overflow: hidden;
+}
+
+.about-company__card_image img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    display: block;
+}
+
+.about-company__card_mountain {
+    min-height: 250px; 
+}
+
+/* Кнопка внизу */
+.about-company__action {
+    display: flex;
+    justify-content: flex-end; 
+    margin-top: 10px;
+}
+
+.about-company__btn {
+    display: inline-block;
+    padding: 16px 36px; 
+    background-color: #ffffff;
+    color: #0b1e32;
+    text-decoration: none;
+    border-radius: 50px; 
+    font-weight: 600;
+    font-size: 18px; 
+    box-shadow: 0 4px 10px rgba(0,0,0,0.05);
+    transition: background-color 0.3s, color 0.3s;
+}
+
+.about-company__btn:hover {
+    background-color: var(--color-blue);
+    color: #07111f;
+}
+
+@media (max-width: 1200px) {
+    .about-hero__title {
+        font-size: 56px;
+    }
+}
+
+@media (max-width: 1024px) {
+    .about-hero {
+        flex-direction: column;
+        text-align: center;
+        padding-top: 120px;
+        gap: 60px;
+    }
+    
+    .about-hero__content, 
+    .about-hero__features {
+        max-width: 100%;
+        flex: 1 1 auto;
+    }
+    
+    .about-hero__feature {
+        text-align: left;
+        max-width: 400px;
+        margin: 0 auto;
+    }
+}
+
+@media (max-width: 768px) {
+    .about-hero__title {
+        font-size: 42px;
+    }
+    
+    .about-hero__image {
+        max-width: 300px;
+    }
+
+    .about-company__grid {
+        flex-direction: column;
+    }
+    
+    .about-company__action {
+        justify-content: center;
+    }
+}

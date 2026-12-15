@@ -1,0 +1,87 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>WWater — Каталог</title>
+    <link rel="stylesheet" href="css/main.css">
+</head>
+<body>
+    <header class="header">
+        <nav class="navigation" aria-label="Основная навигация">
+            <a class="navigation__logo" href="index.html">WWater</a>
+
+            <button class="navigation__burger" id="burgerBtn" aria-label="Открыть меню">
+                <span></span>
+                <span></span>
+                <span></span>
+            </button>
+    
+            <ul class="navigation__list" id="navList">
+                <li>
+                    <a class="navigation__link" href="index.html">Главная</a>
+                </li>
+                <li>
+                    <a class="navigation__link" href="product-original.html">Каталог</a>
+                </li>
+                <li>
+                    <a class="navigation__link" href="about.html">О бренде</a>
+                </li>
+                <li>
+                    <a class="navigation__link" href="contacts.html">Контакты</a>
+                </li>
+            </ul>
+    
+            <a class="navigation__button" href="buy.html">Где купить?</a>
+        </nav>
+    </header>
+
+    <main class="main">
+        <section class="catalog">
+            <h1 class="catalog__title">Продукция</h1>
+            <p class="catalog__subtitle">Выбери свой вкус. Найди идеальный формат для каждого дня.</p>
+            
+            <div class="catalog__grid">
+                
+                <div class="catalog-card">
+                    <img class="catalog-card__image" src="images/bottle-original.png" alt="Бутылка WWater Original">
+                    <h2 class="catalog-card__title">WWATER Original</h2>
+                    <p class="catalog-card__volume">500 мл</p>
+                    <p class="catalog-card__desc">Классическая вода с идеальным балансом минералов. Подходит для ежедневного употребления.</p>
+                    <a class="catalog-card__btn" href="product-original.html">Подробнее</a>
+                </div>
+
+                <div class="catalog-card">
+                    <img class="catalog-card__image" src="images/bottle-sport.png" alt="Бутылка WWater Sport">
+                    <h2 class="catalog-card__title">WWATER Sport</h2>
+                    <p class="catalog-card__volume">750 мл</p>
+                    <p class="catalog-card__desc">Создана специально для активных людей. Восстанавливает водно-солевой баланс после тренировок.</p>
+                    <a class="catalog-card__btn" href="product-sport.html">Подробнее</a>
+                </div>
+
+                <div class="catalog-card">
+                    <img class="catalog-card__image" src="images/bottle-zero.png" alt="Бутылка WWater Zero">
+                    <h2 class="catalog-card__title">WWATER Zero</h2>
+                    <p class="catalog-card__volume">500 мл</p>
+                    <p class="catalog-card__desc">Максимальная лёгкость и чистота. Благодаря низкому содержанию натрия вода не задерживает жидкость.</p>
+                    <a class="catalog-card__btn" href="product-zero.html">Подробнее</a>
+                </div>
+
+                <div class="catalog-card">
+                    <img class="catalog-card__image" src="images/bottle-fusion.png" alt="Бутылка WWater Fusion">
+                    <h2 class="catalog-card__title">WWATER Fusion</h2>
+                    <p class="catalog-card__volume">500 мл</p>
+                    <p class="catalog-card__desc">Микс чистой воды и натуральных фруктовых экстрактов. Освежающий вкус манго и лайма.</p>
+                    <a class="catalog-card__btn" href="product-fusion.html">Подробнее</a>
+                </div>
+
+            </div>
+        </section>
+    </main>
+
+    <footer class="footer">
+        <p class="footer__copyright">© 2026 WWater. Все права защищены.</p>
+    </footer>
+<script src="js/menu.js"></script>
+</body>
+</html>
